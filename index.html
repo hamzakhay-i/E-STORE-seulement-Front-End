@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <header>
+        <div class="header-content">
+            <h1>🛍️ Tech Store</h1>
+            <nav>
+                <a href="index.html" class="active">Accueil</a>
+                <a href="pc_tablette.html">PC & Tablettes</a>
+                <a href="telephones.html">Téléphones</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+   
+    <main>
+        <section class="welcome-section">
+            <h2>Bienvenue dans Tech Store</h2>
+            <p>Découvrez notre sélection de produits électroniques de qualité : ordinateurs, tablettes et smartphones au meilleur prix !</p>
+        </section>
+
+        <section class="categories-section">
+            <h2>Nos Catégories</h2>
+            <div class="category-cards">
+           
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>PC & Tablettes</h3>
+                    <p>Ordinateurs portables et tablettes pour tous vos besoins</p>
+                    <a href="pc_tablette.html" class="category-btn">Découvrir les PC & Tablettes</a>
+                </div>
+
+               
+                <div class="category-card">
+                    <div class="category-icon">📱</div>
+                    <h3>Téléphones</h3>
+                    <p>Smartphones dernière génération avec les meilleures fonctionnalités</p>
+                    <a href="telephones.html" class="category-btn">Voir les Téléphones</a>
+                </div>
+            </div>
+        </section>
+
+   
+        <section class="products-slider-section">
+            <h2>Produits en Vedette</h2>
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <div class="slider-track" id="slider-track">
+                       
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/phone1.jpg" alt="iPhone 15 Pro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">📱</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>iPhone 15 Pro</h3>
+                                    <p class="slider-price">13 200 MAD</p>
+                                    <a href="product-detail.html?product=iphone-15-pro" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+
+                     
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/pc1.jpg" alt="PC Portable Premium" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">💻</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>PC Portable Premium</h3>
+                                    <p class="slider-price">12 500 MAD</p>
+                                    <a href="product-detail.html?product=pc-portable-premium" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+
+                       
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/tablet1.jpg" alt="Tablette Android" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">📱</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>Tablette Android</h3>
+                                    <p class="slider-price">3 200 MAD</p>
+                                    <a href="product-detail.html?product=tablette-android" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Produit 4 - Samsung Galaxy S24 -->
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/phone2.jpg" alt="Samsung Galaxy S24" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">📱</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>Samsung Galaxy S24</h3>
+                                    <p class="slider-price">9 500 MAD</p>
+                                    <a href="product-detail.html?product=samsung-galaxy-s24" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/pc2.jpg" alt="PC Gaming" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">💻</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>PC Gaming</h3>
+                                    <p class="slider-price">15 800 MAD</p>
+                                    <a href="product-detail.html?product=pc-gaming" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/tablet2.jpg" alt="iPad Pro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">📱</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>iPad Pro</h3>
+                                    <p class="slider-price">8 900 MAD</p>
+                                    <a href="product-detail.html?product=ipad-pro" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+
+                       
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/phone3.jpg" alt="Xiaomi 14 Pro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">📱</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>Xiaomi 14 Pro</h3>
+                                    <p class="slider-price">7 800 MAD</p>
+                                    <a href="product-detail.html?product=xiaomi-14-pro" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+
+                     
+                        <div class="slider-item">
+                            <div class="slider-product-card">
+                                <div class="slider-product-image">
+                                    <img src="images/phone4.jpg" alt="Huawei P60 Pro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="fallback-image" style="display: none;">📱</div>
+                                </div>
+                                <div class="slider-product-info">
+                                    <h3>Huawei P60 Pro</h3>
+                                    <p class="slider-price">6 500 MAD</p>
+                                    <a href="product-detail.html?product=huawei-p60-pro" class="slider-btn">Voir le produit</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <button class="slider-btn-prev" id="prevBtn">‹</button>
+                <button class="slider-btn-next" id="nextBtn">›</button>
+              
+                <div class="slider-dots" id="slider-dots"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tech Store - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Téléphones - Mini Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <h1>🛍️ Tech Store</h1>
+            <nav>
+                <a href="index.html">← Accueil</a>
+                <a href="pc_tablette.html">PC & Tablettes</a>
+                <a href="telephones.html" class="active">Téléphones</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="page-header">
+            <h2>Téléphones</h2>
+            <p>Découvrez notre sélection de smartphones dernière génération</p>
+        </section>
+
+        <section class="products-section">
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=iphone-15-pro'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/phone1.jpg" alt="iPhone" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">📱</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPhone 15 Pro</h3>
+                        <p class="product-price">13 200 MAD</p>
+                        <a href="product-detail.html?product=iphone-15-pro" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=samsung-galaxy-s24'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/phone2.jpg" alt="Samsung" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">📱</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Samsung Galaxy S24</h3>
+                        <p class="product-price">9 500 MAD</p>
+                        <a href="product-detail.html?product=samsung-galaxy-s24" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=xiaomi-14-pro'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/phone3.jpg" alt="Xiaomi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">📱</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Xiaomi 14 Pro</h3>
+                        <p class="product-price">7 800 MAD</p>
+                        <a href="product-detail.html?product=xiaomi-14-pro" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=huawei-p60-pro'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/phone4.jpg" alt="Huawei" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">📱</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Huawei P60 Pro</h3>
+                        <p class="product-price">6 500 MAD</p>
+                        <a href="product-detail.html?product=huawei-p60-pro" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Tech Store - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

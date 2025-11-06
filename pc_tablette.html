@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC & Tablettes - Mini Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>🛍️ Tech Store</h1>
+            <nav>
+                <a href="index.html">← Accueil</a>
+                <a href="pc_tablette.html" class="active">PC & Tablettes</a>
+                <a href="telephones.html">Téléphones</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="page-header">
+            <h2>PC & Tablettes</h2>
+            <p>Découvrez notre sélection d'ordinateurs portables et tablettes</p>
+        </section>
+
+        <section class="products-section">
+            <div class="products-grid">
+         
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=pc-portable-premium'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/pc1.jpg" alt="PC Portable" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">💻</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>PC Portable Premium</h3>
+                        <p class="product-price">12 500 MAD</p>
+                        <a href="product-detail.html?product=pc-portable-premium" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+
+             
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=tablette-android'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/tablet1.jpg" alt="Tablette" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">📱</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tablette Android</h3>
+                        <p class="product-price">3 200 MAD</p>
+                        <a href="product-detail.html?product=tablette-android" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+
+               
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=pc-gaming'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/pc2.jpg" alt="PC Gaming" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">💻</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>PC Gaming</h3>
+                        <p class="product-price">15 800 MAD</p>
+                        <a href="product-detail.html?product=pc-gaming" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+
+            
+                <div class="product-card" onclick="window.location.href='product-detail.html?product=ipad-pro'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="images/tablet2.jpg" alt="iPad" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-image" style="display: none;">📱</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPad Pro</h3>
+                        <p class="product-price">8 900 MAD</p>
+                        <a href="product-detail.html?product=ipad-pro" class="slider-btn">Voir le produit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tech Store - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
