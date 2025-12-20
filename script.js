@@ -440,7 +440,21 @@ function initOrderForm(product) {
             return;
         }
 
-        // Simuler l'envoi de la commande
+        // Préparer les données pour l'API
+        const orderData = {
+            product_id: product.id,
+            product_name: product.name,
+            price: product.price,
+            quantity: quantity,
+            name: data.name,
+            phone: data.phone,
+            email: data.email,
+            city: data.city,
+            address: data.address,
+            notes: data.notes || ''
+        };
+
+        // Envoyer la commande au serveur PHP
         const submitBtn = orderForm.querySelector('.submit-btn');
         const originalText = submitBtn.textContent;
         
@@ -448,18 +462,39 @@ function initOrderForm(product) {
         submitBtn.textContent = 'Traitement en cours...';
         submitBtn.style.opacity = '0.7';
 
-        setTimeout(() => {
-            showNotification(`Commande confirmée ! Merci pour votre achat de ${product.name}. Nous vous contacterons bientôt.`, 'success');
-            orderForm.reset();
+        fetch('api/save_order.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(orderData)
+        })
+        .then(response => response.json())
+        .then(result => {
+            if (result.success) {
+                showNotification(
+                    `Commande confirmée ! Numéro : ${result.order_number}. Merci pour votre achat de ${product.name}. Nous vous contacterons bientôt.`, 
+                    'success'
+                );
+                orderForm.reset();
+                
+                // Rediriger après quelques secondes
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 3000);
+            } else {
+                showNotification('Erreur : ' + result.message, 'error');
+            }
+        })
+        .catch(error => {
+            console.error('Erreur:', error);
+            showNotification('Erreur de connexion. Veuillez réessayer.', 'error');
+        })
+        .finally(() => {
             submitBtn.disabled = false;
             submitBtn.textContent = originalText;
             submitBtn.style.opacity = '1';
-            
-            // Optionnel : rediriger après quelques secondes
-            setTimeout(() => {
-                window.location.href = 'index.html';
-            }, 3000);
-        }, 2000);
+        });
     });
 }
 
